@@ -1,0 +1,7 @@
+Aircraft Registration: C-GXYZ
+Audit Date: 2026-11-20
+Current Airframe Total Time: 4820.5
+Last 100-Hour Inspection Completed At: 4700.0
+Last ELT Operational/Bench Test Date: 2024-01-10
+AME License: NONE
+Work Performed: Oil change completed.

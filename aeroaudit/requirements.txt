@@ -1,0 +1,5 @@
+streamlit>=1.67
+ollama
+pydantic
+pypdf
+cryptography>=48.0.0

@@ -1,0 +1,6 @@
+{
+  "jurisdiction": "Transport Canada (CARs) — sample thresholds",
+  "max_hours_since_100hr_inspection": 100.0,
+  "max_days_since_elt_test": 365,
+  "valid_ame_prefixes": ["M1", "M2", "E", "S"]
+}
